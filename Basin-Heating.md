@@ -14,4 +14,4 @@ Parameter | Type | Comment
 --------- | ---- | -------
 input     | ILiquidStack | liquid to be heated
 output    | IItemStack | item popped up from basin
-heatValue | int  | lowest strength of the heat source.<br>for example:<br>0 = daylight (can be disabled in config)<br>1 = torch<br>3 = fire<br>4 = lava
+heatValue | int  | (optional. 1 by default) lowest strength of the heat source.<br>for example:<br>0 = daylight (can be disabled in config)<br>1 = torch<br>3 = fire<br>4 = lava
