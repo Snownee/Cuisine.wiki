@@ -15,25 +15,25 @@ void AxeChopping.add(IOreDictEntry input, IItemStack output);
 # Remove Recipes By ID
 
 ```
-void AxeChopping.remove(string identifier)
+void AxeChopping.remove(string identifier);
 ```
 
 # Remove Recipes By Input
 
 ```
-void AxeChopping.remove(IItemStack input)
+void AxeChopping.remove(IItemStack input);
 ```
 
 # Remove Recipes By Output
 
 ```
-void AxeChopping.removeByOutput(IIngredient output)
+void AxeChopping.removeByOutput(IIngredient output);
 ```
 
 # Clear Recipes
 
 ```
-void AxeChopping.removeAll()
+void AxeChopping.removeAll();
 ```
 
 # Determine If Axe Chopping Is Enabled
@@ -41,7 +41,7 @@ void AxeChopping.removeAll()
 The result is set in configuration file.
 
 ```
-boolean AxeChopping.isEnabled()
+boolean AxeChopping.isEnabled();
 ```
 
 # Get Default Planks Output
@@ -49,7 +49,7 @@ boolean AxeChopping.isEnabled()
 The result is set in configuration file.
 
 ```
-int AxeChopping.getDefaultPlanksOutput()
+int AxeChopping.getDefaultPlanksOutput();
 ```
 
 # Get Default Stick Output
@@ -57,5 +57,5 @@ int AxeChopping.getDefaultPlanksOutput()
 The result is set in configuration file.
 
 ```
-int AxeChopping.getDefaultStickOutput()
+int AxeChopping.getDefaultStickOutput();
 ```
