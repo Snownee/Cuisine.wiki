@@ -7,33 +7,55 @@ import mods.cuisine.AxeChopping;
 # Add Recipes
 
 ```
-AxeChopping.add(IItemStack input, IItemStack output);
+void AxeChopping.add(IItemStack input, IItemStack output);
 
-AxeChopping.add(IOreDictEntry input, IItemStack output);
+void AxeChopping.add(IOreDictEntry input, IItemStack output);
 ```
 
 # Remove Recipes By ID
 
 ```
-AxeChopping.remove(string identifier)
+void AxeChopping.remove(string identifier)
 ```
 
 # Remove Recipes By Input
 
 ```
-AxeChopping.remove(IItemStack input)
+void AxeChopping.remove(IItemStack input)
 ```
 
 # Remove Recipes By Output
 
 ```
-AxeChopping.removeByOutput(IIngredient output)
+void AxeChopping.removeByOutput(IIngredient output)
 ```
 
 # Clear Recipes
 
 ```
-AxeChopping.removeAll()
+void AxeChopping.removeAll()
 ```
 
-# 
+# Determine If Axe Chopping Is Enabled
+
+The result is set in configuration file.
+
+```
+boolean AxeChopping.isEnabled()
+```
+
+# Get Default Planks Output
+
+The result is set in configuration file.
+
+```
+int AxeChopping.getDefaultPlanksOutput()
+```
+
+# Get Default Stick Output
+
+The result is set in configuration file.
+
+```
+int AxeChopping.getDefaultStickOutput()
+```
